@@ -1,0 +1,1 @@
+Tento projekt je pod licencí [MIT](LICENSE).
