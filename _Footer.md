@@ -1,4 +1,4 @@
-### Tvůrce
+### Tvůrce projektu
 
 [Vojtěch Habeš](https://www.github.com/vojhab)
 
