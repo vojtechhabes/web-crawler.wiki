@@ -17,8 +17,8 @@ Běhová smyčka programu provádí následující činnosti:
 
 1. Připojení k databázi pomocí pg modulu a proměnných z .env souboru.
 2. Získání nejstaršího záznamu z tabulky QUEUE_TABLE.
-3. Pokud je záznam null (fronta je prázdná), smyčka se ukončí a program skončí.
-4. Pokud je záznam nalezen, zavolá funkci crawl() z crawler.js.
-5. Funkce crawl() získá informace o webové stránce pomocí funkce getDataAboutWebsite(), uloží data do databáze pomocí funkce writeCrawledWebsite(), a přidá odkazy na další stránky do fronty pro další zpracování pomocí funkce addLinksToQueue().
+3. Pokud záznam není nalezen (fronta je prázdná), smyčka se ukončí a program skončí.
+4. Pokud je záznam nalezen, zavolá se funkce crawl().
+5. Funkce crawl() získá informace o webové stránce pomocí funkce getDataAboutWebsite(), data pak uloží do databáze pomocí funkce writeCrawledWebsite(), a přidá odkazy na další stránky do fronty pro další zpracování pomocí funkce addLinksToQueue().
 6. Poté, co je stránka zpracována, smaže se záznam z tabulky QUEUE_TABLE.
 7. Před dalším zpracováním se provede pauza na jednu sekundu pomocí setTimeout() funkce.
