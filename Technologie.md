@@ -1,4 +1,4 @@
-# Technologie
+# Využité technologie
 
 - Node.js
 - PostgreSQL
