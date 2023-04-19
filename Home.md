@@ -1,7 +1,9 @@
 # Náplň projektu
 
-Tento Node.js program jako pavouk prochází webové stránky a sbírá o nich různá data. Tyto cenné informace jsou pak ukládány do PostgreSQL databáze a slouží jako zdroj informací pro další analýzy a výzkum.
+Tento projekt využívá moderní technologie pro sběr a ukládání dat z webových stránek. Framework Node.js umožňuje rychlý a efektivní běh web crawleru. Navíc, díky PostgreSQL databázi, která je použita jako úložiště informací, jsou data snadno a rychle dostupná pro další použití.
 
 # Budoucnost projektu
 
-V budoucnosti by bylo možné rozšířit tento projekt o další funkce a vylepšení, jako například přidání možnosti sběru různých obrázků a videí nebo optimalizaci kódu pro efektivnější sběr dat. Dále je plánované rozšířit projekt o vyhledávač, který by využíval shromážděná data z databáze.
+V budoucnosti je plánováno rozšíření projektu o další funkce a vylepšení. Jedním z těchto rozšíření by mohlo být přidání možnosti sběru různých typů mediálního obsahu, jako jsou obrázky a videa. To by umožnilo projektu sbírat a ukládat mnohem více informací. Dalším plánovaným vylepšením je optimalizace kódu pro efektivnější sběr dat, což by mohlo zlepšit rychlost.
+
+Kromě toho je v plánu rozšířit projekt o vyhledávač, který by využíval shromážděná data z databáze. Tento vyhledávač by umožnil uživatelům snadno vyhledávat a procházet webové stránky, které jsou v databázi uloženy.
