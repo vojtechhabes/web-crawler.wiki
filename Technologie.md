@@ -4,7 +4,7 @@ Jedním z hlavních prvků tohoto projektu je **Node.js**, což je open-source f
 
 Dalším klíčovým prvkem projektu je **PostgreSQL**, což je výkonná databáze. **PostgreSQL** nabízí široké spektrum funkcí pro správu a ukládání dat a umožňuje uživatelům efektivně ukládat a vyhledávat data.
 
-## Použité npm balíčky
+## npm balíčky
 
 - **pg** pro přístup k PostgreSQL databázi
 - **Cheerio** pro zpracování HTML stránek
