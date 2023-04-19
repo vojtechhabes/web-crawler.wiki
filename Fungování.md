@@ -10,7 +10,9 @@ Projekt se skládá ze tří hlavních souborů: **crawler.js**, **app.js** a **
 
 # Základní princip
 
-Základní princip fungování tohoto projektu spočívá v tom, že program sbírá data z webových stránek a ukládá je do databáze. Program běží ve smyčce, kde postupně zpracovává jednotlivé stránky a přidává nové odkazy do fronty pro další zpracování.
+Program využívá pokročilé technologie pro procházení a analýzu webových stránek, což umožňuje efektivní sběr dat z velkého množství různých zdrojů. Kromě toho umožňuje program také ukládání dat do PostgreSQL databáze, což je jedna z nejvýkonnějších a nejpoužívanějších databázových řešení na trhu.
+
+Při běhu programu je vykonávána řada různých úloh, které umožňují efektivní sběr a zpracování dat. Program pracuje ve smyčce, kde z fronty postupně zpracovává jednotlivé stránky a přidává tam nové odkazy pro další zpracování. Tento postup umožňuje programu efektivně procházet většinu stránek na internetu.
 
 # Běhová smyčka
 Běhová smyčka programu provádí následující činnosti:
