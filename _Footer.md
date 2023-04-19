@@ -1,7 +1,7 @@
-# Tvůrce
+### Tvůrce
 
 [Vojtěch Habeš](https://www.github.com/vojhab)
 
-# Licence
+### Licence
 
 Tento projekt je pod licencí [MIT](LICENSE).
