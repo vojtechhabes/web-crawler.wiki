@@ -25,6 +25,6 @@ Běhová smyčka programu provádí následující činnosti:
 6. Poté, co je stránka zpracována, smaže se záznam z tabulky QUEUE_TABLE.
 7. Před dalším zpracováním se provede pauza na jednu sekundu pomocí setTimeout() funkce.
 
-Zjednodušené vysvětlení:
+## Zjednodušené vysvětlení smyčky
 
 ![web-crawler-functioning](https://raw.githubusercontent.com/vojhab/web-crawler/main/web-crawler-functioning.gif)
