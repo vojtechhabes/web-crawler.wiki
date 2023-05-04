@@ -26,4 +26,5 @@ Běhová smyčka programu provádí následující činnosti:
 7. Před dalším zpracováním se provede pauza na jednu sekundu pomocí setTimeout() funkce.
 
 Zjednodušené vysvětlení:
+
 ![web-crawler-functioning](https://raw.githubusercontent.com/vojhab/web-crawler/main/web-crawler-functioning.gif)
