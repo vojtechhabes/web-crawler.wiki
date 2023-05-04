@@ -5,7 +5,7 @@
 
 ## npm balíčky
 
-Následující npm balíčky jsou používány v tomto projektu:
+V tomto projektu jsou používány následující npm balíčky:
 
 - **pg**: umožňuje přístup k PostgreSQL databázi
 - **Cheerio**: dokáže zpracovávat HTML stránky
