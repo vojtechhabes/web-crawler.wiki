@@ -1,11 +1,11 @@
-# Před instalací potřebujete
+# Před spuštěním potřebujete
 
 - Nainstalované **Node.js**
 - **PostgreSQL** databázi
 - Nainstalovaný **Git**
 - Libovolný **editor kódu**
 
-# Začátek instalace
+# Začátek spouštění
 
 Naklonujte tento repozitář:
 
