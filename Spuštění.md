@@ -13,13 +13,15 @@ Naklonujte tento repozitář:
   git clone https://github.com/vojhab/web-crawler.git
 ```
 
-Otevřete terminál v adresáři s repozitářem nainstalujte všechny potřebné balíčky:
+Otevřete příkazový řádek v adresáři s naklonovaným repozitářem nainstalujte všechny potřebné balíčky:
 
 ```bash
   npm install
 ```
 
-Vytvořte .env soubor, vložte do něj tento kód a doplňte hodnoty dle svých potřeb:
+## .env soubor
+
+Vytvořte .env soubor, vložte do něj tyto parametry a doplňte hodnoty dle svých potřeb:
 
 ```
 USER_AGENT=
@@ -31,6 +33,8 @@ DB_NAME=
 DB_PASSWORD=
 DB_PORT=
 ```
+
+## Konfigurace PostgreSQL
 
 V PostgreSQL databázi vytvořte tabulku se stejným názvem, jaký je v .env souboru u CRAWLED_TABLE, která bude sloužit pro ukládání imformací o nalezených webech:
 
@@ -58,8 +62,8 @@ CREATE TABLE name (
 );
 ```
 
-Nakonec vložte do tabulky "queue" url adresu, na které má web crawler začít:
+Nakonec vložte do tabulky QUEUE_TABLE url adresu (nebo více), na které má web crawler začít:
 
 ```sql
-INSERT INTO queue (url) VALUES ('https://www.example.com');
+INSERT INTO name (url) VALUES ('https://www.example.com');
 ```
