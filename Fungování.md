@@ -2,11 +2,11 @@
 
 Projekt se skládá ze tří hlavních souborů: **crawler.js**, **app.js** a **.env**.
 
-- **crawler.js** obsahuje funkce pro sbírání dat z webových stránek a práci s databází. Obsahuje tedy funkce pro získávání dat z URL, ukládání těchto dat do databáze a další funkce pro práci s databází.
+- **crawler.js** - Obsahuje funkce pro sbírání dat z webových stránek a práci s databází. Obsahuje tedy funkce pro získávání dat z URL, ukládání těchto dat do databáze a další funkce pro práci s databází.
 
-- **app.js** obsahuje hlavní běhovou smyčku programu.
+- **app.js** - Obsahuje hlavní běhovou smyčku programu.
 
-- **.env** soubor obsahuje konfigurační proměnné, jako jsou informace o připojení k databázi, tabulky používané v databázi a informace o User-Agent hlavičce pro HTTP požadavky.
+- **.env** - Soubor obsahuje konfigurační proměnné, jako jsou informace o připojení k databázi, tabulky používané v databázi a informace o User-Agent hlavičce pro HTTP požadavky.
 
 # Základní princip
 
