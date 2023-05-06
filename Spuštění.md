@@ -1,9 +1,10 @@
 # Před spuštěním potřebujete
 
-- Nainstalované **Node.js**
-- **PostgreSQL** databázi
-- Nainstalovaný **Git**
-- Libovolný **editor kódu**
+- Nainstalované [Node.js](https://nodejs.org)
+- [PostgreSQL v14](https://www.postgresql.org) databázi
+- Nainstalované rozšíření [pgvector](https://github.com/pgvector/pgvector) na PostgreSQL databázi
+- Nainstalovaný [Git](https://git-scm.com)
+- Libovolný editor kódu
 
 # Začátek spouštění
 
