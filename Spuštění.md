@@ -40,15 +40,15 @@ V PostgreSQL databázi vytvořte tabulku se stejným názvem, jaký je v .env so
 
 ```sql
 CREATE TABLE name (
-  id SERIAL PRIMARY KEY,
-  timestamp TIMESTAMP NOT NULL DEFAULT NOW(),
-  url TEXT NOT NULL,
-  title TEXT,
-  description TEXT,
-  keywords TEXT,
-  headings TEXT[],
-  links TEXT[],
-  texts TEXT[]
+    id SERIAL PRIMARY KEY,
+    timestamp TIMESTAMP NOT NULL DEFAULT NOW(),
+    url TEXT NOT NULL,
+    title TEXT,
+    description TEXT,
+    keywords TEXT,
+    content TEXT,
+    links TEXT[],
+    embeddings vector(384)
 );
 ```
 
