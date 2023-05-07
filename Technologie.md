@@ -2,11 +2,11 @@
 
 - [Node.js](https://nodejs.org): Open-source framework pro běh JavaScriptového kódu na straně serveru.
 - [PostgreSQL](https://www.postgresql.org): Databáze, která nabízí široké spektrum funkcí pro správu a ukládání dat a umožňuje uživatelům efektivně ukládat a vyhledávat data.
-- [TensorFlow.js][(https://huggingface.co/inference-api](https://www.tensorflow.org/js)): Je open-source knihovna pro strojové učení a práci s neuronovými sítěmi, kterou lze použít v JavaScriptu jak v prohlížeči, tak i na straně serveru pomocí Node.js.
+- [TensorFlow.js](https://www.tensorflow.org/js): Je open-source knihovna pro strojové učení a práci s neuronovými sítěmi, kterou lze použít v JavaScriptu jak v prohlížeči, tak i na straně serveru pomocí Node.js.
 
 ## npm balíčky
 
-V tomto projektu jsou používány následující npm balíčky:
+V tomto projektu jsou použity následující npm balíčky:
 
 - [node-postgres](https://www.npmjs.com/package/pg): Umožňuje přístup k PostgreSQL databázi.
 - [cheerio](https://www.npmjs.com/package/cheerio): Dokáže zpracovávat HTML stránky.
