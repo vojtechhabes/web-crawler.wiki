@@ -49,7 +49,7 @@ CREATE TABLE name (
     keywords TEXT,
     content TEXT,
     links TEXT[],
-    embeddings vector(384)
+    embeddings vector(512)
 );
 ```
 
