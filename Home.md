@@ -11,6 +11,6 @@ Kromě toho se již pracuje na [vyhledávači Ding](https://github.com/vojhab/di
 Časem je také zamýšleno přidat spoustu nových funkcí a změn. Mezi ně patří:
 
 - [x] použít [pgvector](https://github.com/pgvector/pgvector) pro ukládání vnoření slov
-- [ ] pokud není dostupný popis stránky, vytvořit ho pomocí [facebook/bart-large-cnn](https://huggingface.co/facebook/bart-large-cnn) (nebo podobného modelu)
-- [ ] pokud nejsou dostupná klíčová slova stránky, extrahovat je pomocí [ml6team/keyphrase-extraction-distilbert-inspec](https://huggingface.co/ml6team/keyphrase-extraction-distilbert-inspec)
-- [ ] použít [@huggingface/inference](https://www.npmjs.com/package/@huggingface/inference) pro přístup k [Inference API od Hugging Face](https://huggingface.co/inference-api) (nebo podobného modelu)
+- [x] pokud není dostupný popis stránky, vytvořit ho automaticky
+- [ ] pokud nejsou dostupná klíčová slova stránky, extrahovat je pomocí [ml6team/keyphrase-extraction-distilbert-inspec](https://huggingface.co/ml6team/keyphrase-extraction-distilbert-inspec) (nebo podobného modelu)
+- [x] použít [TensorFlow.js](https://www.tensorflow.org/js) místo Inference API k získávání vnoření slov
