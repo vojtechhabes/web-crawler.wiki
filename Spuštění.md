@@ -63,8 +63,13 @@ CREATE TABLE name (
 );
 ```
 
-Nakonec vložte do tabulky QUEUE_TABLE url adresu (nebo více), na které má web crawler začít:
+Vložte do tabulky QUEUE_TABLE url adresu (nebo více), na které má web crawler začít:
 
 ```sql
 INSERT INTO name (url) VALUES ('https://www.example.com');
+```
+
+## Spuštění programu
+```
+npm run start
 ```
