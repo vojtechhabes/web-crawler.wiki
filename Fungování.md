@@ -6,8 +6,6 @@ Projekt se skládá ze tří hlavních souborů: **crawler.js**, **app.js** a **
 
 - **app.js**: Obsahuje hlavní běhovou smyčku programu.
 
-- **huggingface.js**: Obsahuje funkce využívající Hugging Face Inference API pro bezplatný přístup k AI modelům.
-
 - **.env**: Obsahuje konfigurační proměnné, jako jsou informace o připojení k databázi, tabulky používané v databázi a informace o User-Agent hlavičce pro HTTP požadavky.
 
 # Základní princip
